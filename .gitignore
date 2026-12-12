@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+*.pyo
+save.json
+data/notebook.json
+logs/*.log
