@@ -13,5 +13,5 @@
 
 1. Скачать файлы репозитория или клонировать его:
    ```bash
-   git clone <URL_вашего_репозитория>
+   git clone <https://github.com/sonazalkina390-beep/practice_02.git>
    cd ConsoleGame_OOP_Python
